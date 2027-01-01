@@ -672,6 +672,7 @@
   "editorSettings": {
     "encryptionEnabled": false,
     "argId": "",
+    "bookmarks": [],
     "fxGroupBlocks": [
       {
         "id": "그룹1",
@@ -11605,7 +11606,7 @@
   ],
   "autoCoef": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-23T14:56:06.928Z",
+    "generatedAt": "2027-01-01T16:02:00.313Z",
     "description": "Final speedupCoef = baseSpeedupCoef * autoSpeedupCoefMultiplier. Load restores editable coef 0/1 from baseSpeedupCoef.",
     "settings": {
       "sigmaMs": 1600,
